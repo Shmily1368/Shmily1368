@@ -59,8 +59,8 @@ Windows ETW collection, call-stack feature extraction, and random-forest behavio
 **Recent Development**
 
 <!-- recent-development:start -->
-<a href="https://github.com/Shmily1368/DailySecurity/commit/5ce512fa3a04d2eef671f16a6b758cbabc76a119">chore(data): publish verified daily security snapshot</a><br>
-<sub>DailySecurity · 2026-12-07</sub>
+<a href="https://github.com/Shmily1368/DailySecurity/commit/b0dc5d5da115758b2bf66deadf41225e565c1026">chore(data): publish verified daily security snapshot</a><br>
+<sub>DailySecurity · 2026-12-08</sub>
 
 <a href="https://github.com/Shmily1368/etw-behavior-detection/commit/05ff0227953335dade5d9881262f0e79555ea1c0">Document successful cloud builds and verification scope</a><br>
 <sub>etw-behavior-detection · 2026-10-30</sub>
